@@ -7,6 +7,7 @@ You can find our own OSS repositories over at Codeberg: <https://codeberg.org/in
 
 ### 2026
 
+- https://github.com/facet-rs/facet/pull/2671
 - https://github.com/twittner/minicbor/pull/81
 - https://github.com/twittner/minicbor/pull/79
 - https://github.com/wcampbell0x2a/backhand/pull/816
